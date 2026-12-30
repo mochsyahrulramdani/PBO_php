@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg
+PUBLIC "-//W3C//DTD SVG 1.1//EN"
+       "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg viewBox="103 22 575 448" width="472px" height="426px" xmlns="http://www.w3.org/2000/svg" version="1.1">
+   <line x1="229" y1="131" x2="239" y2="131" style="stroke:#b0b;stroke-width:1;"/>
+   <line x1="392" y1="67" x2="402" y2="67" style="stroke:#b0b;stroke-width:1;"/>
+   <line x1="239" y1="131" x2="392" y2="67" style="stroke:#b0b;stroke-width:1;"/>
+   <line x1="236.5" y1="131" x2="232.96446609407" y2="134.53553390593" style="stroke:#b0b;stroke-width:2;"/>
+   <line x1="236.5" y1="131" x2="232.96446609407" y2="127.46446609407" style="stroke:#b0b;stroke-width:2;"/>
+   <line x1="397" y1="67" x2="393.46446609407" y2="70.535533905933" style="stroke:#b0b;stroke-width:2;"/>
+   <line x1="397" y1="67" x2="393.46446609407" y2="63.464466094067" style="stroke:#b0b;stroke-width:2;"/>
+   <line x1="229" y1="151" x2="239" y2="151" style="stroke:#bbb;stroke-width:1;"/>
+   <line x1="341" y1="303" x2="351" y2="303" style="stroke:#bbb;stroke-width:1;"/>
+   <line x1="239" y1="151" x2="341" y2="303" style="stroke:#bbb;stroke-width:1;"/>
+   <line x1="236.5" y1="151" x2="232.96446609407" y2="154.53553390593" style="stroke:#bbb;stroke-width:2;"/>
+   <line x1="236.5" y1="151" x2="232.96446609407" y2="147.46446609407" style="stroke:#bbb;stroke-width:2;"/>
+   <line x1="346" y1="303" x2="342.46446609407" y2="306.53553390593" style="stroke:#bbb;stroke-width:2;"/>
+   <line x1="346" y1="303" x2="342.46446609407" y2="299.46446609407" style="stroke:#bbb;stroke-width:2;"/>
+   <rect width="111" height="20" x="118" y="81" style="fill:#007;stroke:black;"/>
+   <text width="111" height="20" x="123" y="95" style="fill:#fff;" font-family="Arial" font-size="16px"> detail_pesanan</text>
+   <rect width="111" height="20" x="118" y="101" style="fill:#aea;stroke:black;"/>
+   <text width="111" height="20" x="123" y="115" style="fill:black;" font-family="Arial" font-size="16px">id</text>
+   <rect width="111" height="20" x="118" y="121" style="fill:none;stroke:black;"/>
+   <text width="111" height="20" x="123" y="135" style="fill:black;" font-family="Arial" font-size="16px">pesanan_id</text>
+   <rect width="111" height="20" x="118" y="141" style="fill:none;stroke:black;"/>
+   <text width="111" height="20" x="123" y="155" style="fill:black;" font-family="Arial" font-size="16px">menu_id</text>
+   <rect width="111" height="20" x="118" y="161" style="fill:none;stroke:black;"/>
+   <text width="111" height="20" x="123" y="175" style="fill:black;" font-family="Arial" font-size="16px">nama_menu</text>
+   <rect width="111" height="20" x="118" y="181" style="fill:none;stroke:black;"/>
+   <text width="111" height="20" x="123" y="195" style="fill:black;" font-family="Arial" font-size="16px">jumlah</text>
+   <rect width="111" height="20" x="118" y="201" style="fill:none;stroke:black;"/>
+   <text width="111" height="20" x="123" y="215" style="fill:black;" font-family="Arial" font-size="16px">harga_satuan</text>
+   <rect width="111" height="20" x="118" y="221" style="fill:none;stroke:black;"/>
+   <text width="111" height="20" x="123" y="235" style="fill:black;" font-family="Arial" font-size="16px">subtotal</text>
+   <rect width="95" height="20" x="351" y="273" style="fill:#007;stroke:black;"/>
+   <text width="95" height="20" x="356" y="287" style="fill:#fff;" font-family="Arial" font-size="16px"> menu</text>
+   <rect width="95" height="20" x="351" y="293" style="fill:#aea;stroke:black;"/>
+   <text width="95" height="20" x="356" y="307" style="fill:black;" font-family="Arial" font-size="16px">id</text>
+   <rect width="95" height="20" x="351" y="313" style="fill:none;stroke:black;"/>
+   <text width="95" height="20" x="356" y="327" style="fill:black;" font-family="Arial" font-size="16px">kode_menu</text>
+   <rect width="95" height="20" x="351" y="333" style="fill:none;stroke:black;"/>
+   <text width="95" height="20" x="356" y="347" style="fill:black;" font-family="Arial" font-size="16px">nama_menu</text>
+   <rect width="95" height="20" x="351" y="353" style="fill:none;stroke:black;"/>
+   <text width="95" height="20" x="356" y="367" style="fill:black;" font-family="Arial" font-size="16px">kategori</text>
+   <rect width="95" height="20" x="351" y="373" style="fill:none;stroke:black;"/>
+   <text width="95" height="20" x="356" y="387" style="fill:black;" font-family="Arial" font-size="16px">harga</text>
+   <rect width="95" height="20" x="351" y="393" style="fill:none;stroke:black;"/>
+   <text width="95" height="20" x="356" y="407" style="fill:black;" font-family="Arial" font-size="16px">tersedia</text>
+   <rect width="95" height="20" x="351" y="413" style="fill:none;stroke:black;"/>
+   <text width="95" height="20" x="356" y="427" style="fill:black;" font-family="Arial" font-size="16px">created_at</text>
+   <rect width="158" height="20" x="402" y="37" style="fill:#007;stroke:black;"/>
+   <text width="158" height="20" x="407" y="51" style="fill:#fff;" font-family="Arial" font-size="16px"> pesanan</text>
+   <rect width="158" height="20" x="402" y="57" style="fill:#aea;stroke:black;"/>
+   <text width="158" height="20" x="407" y="71" style="fill:black;" font-family="Arial" font-size="16px">id</text>
+   <rect width="158" height="20" x="402" y="77" style="fill:none;stroke:black;"/>
+   <text width="158" height="20" x="407" y="91" style="fill:black;" font-family="Arial" font-size="16px">id_transaksi</text>
+   <rect width="158" height="20" x="402" y="97" style="fill:none;stroke:black;"/>
+   <text width="158" height="20" x="407" y="111" style="fill:black;" font-family="Arial" font-size="16px">no_meja</text>
+   <rect width="158" height="20" x="402" y="117" style="fill:none;stroke:black;"/>
+   <text width="158" height="20" x="407" y="131" style="fill:black;" font-family="Arial" font-size="16px">waktu_pemesanan</text>
+   <rect width="158" height="20" x="402" y="137" style="fill:none;stroke:black;"/>
+   <text width="158" height="20" x="407" y="151" style="fill:black;" font-family="Arial" font-size="16px">metode_pembayaran</text>
+   <rect width="158" height="20" x="402" y="157" style="fill:none;stroke:black;"/>
+   <text width="158" height="20" x="407" y="171" style="fill:black;" font-family="Arial" font-size="16px">total_harga</text>
+   <rect width="158" height="20" x="402" y="177" style="fill:none;stroke:black;"/>
+   <text width="158" height="20" x="407" y="191" style="fill:black;" font-family="Arial" font-size="16px">status</text>
+   <rect width="158" height="20" x="402" y="197" style="fill:none;stroke:black;"/>
+   <text width="158" height="20" x="407" y="211" style="fill:black;" font-family="Arial" font-size="16px">status_bayar</text>
+</svg>
